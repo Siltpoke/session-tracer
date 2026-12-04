@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "session-tracer"
+version = "0.1.0"
+description = "Neutral, open-format trace of a Claude Code coding-agent session (files, commands, tests, git)."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+license = { text = "PolyForm Perimeter License 1.0.1" }
+authors = [{ name = "Jiaqi Duan", email = "jd.victoria.work@gmail.com" }]
+
+[project.scripts]
+session-tracer = "session_tracer.cli:run"
+
+[tool.setuptools.packages.find]
+include = ["session_tracer*"]
